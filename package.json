@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/secfin-ts-jwk-thumbprint",
+  "version": "1.0.0",
+  "description": "Computes RFC 7638 SHA-256 Base64URL thumbprints for OAuth2 DPoP & mTLS keys.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
